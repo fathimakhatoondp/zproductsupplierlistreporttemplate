@@ -41,4 +41,19 @@ An SAP Fiori application.
 
 1. Active NodeJS LTS (Long Term Support) version and associated supported NPM version.  (See https://nodejs.org)
 
+## Application Output
 
+### Initial View List Report of Products
+![LRProducts](docs/LR-InitialView-Products-Annotations.png)
+
+### List Report Custom Filter for ID
+![LRIDCustomFilter](docs/LR-ID-CustomFilter-Annotation.png)
+
+### On ItemPress in Object Page display Supplier, Products and Categories details
+![OPAllDetails](docs/OP-Supplier-CategoryDetails-Annotations.png)
+
+### Object Page Edit Automatic
+![OPEdit](docs/OP-Edit-Supplier-Category-Automatically-Annotation.png)
+
+### Object Page Delete Automatic but Error
+![OPDelete](docs/OP-Delete-Error-Annotation.png)
